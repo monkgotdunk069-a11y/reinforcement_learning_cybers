@@ -1,0 +1,63 @@
+﻿
+=== DETECTOR (n=20,000 per condition; true class priors) ===
+condition  model                              macroF1  det.rate  false-alarm  mean-reward
+test       DQN detector                       0.861    0.910    0.039        0.848
+test       Gaussian-Bayes (knows generator)   0.873    0.822    0.015        0.807
+test       logistic-regression                0.891    0.908    0.043        0.855
+test       random-forest                      0.898    0.920    0.042        0.867
+test       random-forest (cost-sensitive)     0.900    0.899    0.030        0.865
+test       random-forest (balanced)           0.898    0.920    0.042        0.866
+
+drift      DQN detector                       0.852    0.880    0.032        0.825
+drift      Gaussian-Bayes (knows generator)   0.856    0.845    0.025        0.804
+drift      logistic-regression                0.846    0.900    0.075        0.797
+drift      random-forest                      0.878    0.901    0.046        0.839
+drift      random-forest (cost-sensitive)     0.888    0.874    0.029        0.842
+drift      random-forest (balanced)           0.881    0.895    0.042        0.840
+
+stealth50  DQN detector                       0.759    0.787    0.039        0.731
+stealth50  Gaussian-Bayes (knows generator)   0.705    0.578    0.015        0.574
+stealth50  logistic-regression                0.806    0.778    0.043        0.736
+stealth50  random-forest                      0.814    0.808    0.042        0.764
+stealth50  random-forest (cost-sensitive)     0.798    0.767    0.030        0.744
+stealth50  random-forest (balanced)           0.817    0.807    0.042        0.763
+
+noisy      DQN detector                       0.765    0.883    0.071        0.763
+noisy      Gaussian-Bayes (knows generator)   0.826    0.825    0.040        0.773
+noisy      logistic-regression                0.798    0.905    0.111        0.754
+noisy      random-forest                      0.824    0.901    0.081        0.791
+noisy      random-forest (cost-sensitive)     0.851    0.863    0.042        0.812
+noisy      random-forest (balanced)           0.840    0.883    0.061        0.804
+
+Posterior-from-Q calibration for P(attack): ECE = 0.087
+
+=== DEFENDER (200 held-out paired scenarios) ===
+policy                                       return (95% CI)       damage  collateral  compromises  attackers-mitigated  benign-mitigated
+always-allow (no defence)                    -139.26 ±  9.86   136.30       0.00        0.74               0.000            0.000
+random (valid actions)                        -56.32 ±  2.28    12.47      41.78        0.34               1.000            1.000
+detector-argmax -> block                      -30.32 ±  3.97    21.66       7.33        0.30               0.944            0.187
+threshold(block>=0.40, limit>=0.30)           -25.36 ±  3.26    16.06       8.21        0.24               0.955            0.183
+CyberShield DQN                               -23.60 ±  2.26    10.82      10.56        0.36               0.994            0.441
+oracle (true labels)                           -7.26 ±  1.02     6.42       0.00        0.18               1.000            0.000
+DQN defender + Bayes detector (mismatch)      -27.55 ±  2.85    17.19       8.39        0.34               0.944            0.311
+
+Paired DQN - tuned-threshold return: +1.77 ± 2.72 (DQN better in 43% of scenarios)
+  stress=drift     CyberShield DQN                               -22.25 ±  2.90
+  stress=drift     threshold(block>=0.40, limit>=0.30)           -23.86 ±  4.43
+  stress=drift     always-allow (no defence)                    -135.23 ± 13.00
+  stress=stealth50 CyberShield DQN                               -24.33 ±  3.27
+  stress=stealth50 threshold(block>=0.40, limit>=0.30)           -23.63 ±  4.25
+  stress=stealth50 always-allow (no defence)                    -135.23 ± 13.00
+  stress=noisy     CyberShield DQN                               -27.20 ±  3.52
+  stress=noisy     threshold(block>=0.40, limit>=0.30)           -32.55 ±  3.49
+  stress=noisy     always-allow (no defence)                    -135.23 ± 13.00
+
+DQN action share by TRUE source type (rows sum to 1):
+               ALLOW  RATE_LIMIT       BLOCK    HONEYPOT
+normal          0.74        0.23        0.02        0.01
+dos             0.02        0.29        0.52        0.17
+probe           0.06        0.80        0.08        0.06
+r2l             0.08        0.57        0.27        0.08
+u2r             0.08        0.56        0.33        0.03
+
+Wrote results/summary.json and plots.

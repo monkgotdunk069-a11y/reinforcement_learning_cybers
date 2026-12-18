@@ -1,0 +1,65 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Dashboard (Streamlit)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": ["run", "app.py", "--server.port", "8501"],
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true
+    },
+    {
+      "name": "Train detector (full)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/train_detector.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Train detector (quick, 8k steps)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/train_detector.py",
+      "args": ["--steps", "8000", "--out", "artifacts_quick"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Train defender (full)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/train_defender.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Train defender (quick, 20k steps)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/train_defender.py",
+      "args": ["--steps", "20000", "--name", "defender_quick"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Evaluate",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/evaluate.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run tests (pytest)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["-q", "tests"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.claude/
+
+# throwaway outputs of quick smoke runs (the main artifacts/ and results/ are committed on purpose)
+artifacts_quick/
+artifacts_smoke/
+artifacts/defender_quick*

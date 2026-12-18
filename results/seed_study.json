@@ -1,0 +1,31 @@
+{
+ "threshold": {
+  "return": -25.364549999999998
+ },
+ "agents": {
+  "defender": {
+   "return": -23.598125,
+   "ci95": 2.2629014557645633,
+   "paired_vs_threshold": 1.7664250000000004,
+   "paired_ci95": 2.719420629336524,
+   "compromises": 0.365,
+   "benign_mitigated": 0.440713536201469
+  },
+  "defender_s1": {
+   "return": -24.157850000000003,
+   "ci95": 2.142851304581997,
+   "paired_vs_threshold": 1.206699999999996,
+   "paired_ci95": 2.806554027590383,
+   "compromises": 0.355,
+   "benign_mitigated": 0.4302203567681007
+  },
+  "defender_s2": {
+   "return": -27.020699999999998,
+   "ci95": 2.155335757451918,
+   "paired_vs_threshold": -1.6561500000000018,
+   "paired_ci95": 3.0101353220639617,
+   "compromises": 0.325,
+   "benign_mitigated": 0.670514165792235
+  }
+ }
+}

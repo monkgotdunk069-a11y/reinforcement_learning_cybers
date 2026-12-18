@@ -1,0 +1,23 @@
+﻿Training DQN detector (synthetic) for 60000 steps ...
+  step    5000 | eps 0.68 | loss 0.0590 | train-ret(20)  -100.38 | val-score   0.8580 | best   0.8580
+  step   10000 | eps 0.37 | loss 0.0695 | train-ret(20)    28.34 | val-score   0.8513 | best   0.8580
+  step   15000 | eps 0.05 | loss 0.0819 | train-ret(20)   134.54 | val-score   0.8438 | best   0.8580
+  step   20000 | eps 0.05 | loss 0.0915 | train-ret(20)   199.64 | val-score   0.8418 | best   0.8580
+  step   25000 | eps 0.05 | loss 0.1010 | train-ret(20)   196.94 | val-score   0.8423 | best   0.8580
+  step   30000 | eps 0.05 | loss 0.1114 | train-ret(20)   201.87 | val-score   0.8430 | best   0.8580
+  step   35000 | eps 0.05 | loss 0.1213 | train-ret(20)   193.29 | val-score   0.8446 | best   0.8580
+  step   40000 | eps 0.05 | loss 0.1276 | train-ret(20)   199.47 | val-score   0.8475 | best   0.8580
+  step   45000 | eps 0.05 | loss 0.1284 | train-ret(20)   203.34 | val-score   0.8566 | best   0.8580
+  step   50000 | eps 0.05 | loss 0.1393 | train-ret(20)   203.61 | val-score   0.8473 | best   0.8580
+  step   55000 | eps 0.05 | loss 0.1429 | train-ret(20)   199.24 | val-score   0.8526 | best   0.8580
+  step   60000 | eps 0.05 | loss 0.1510 | train-ret(20)   208.08 | val-score   0.8565 | best   0.8580
+
+Baselines on the same test set (trained on the same amount of data):
+model                        macro-F1  det.rate  false-alarm  mean-reward
+DQN detector                 0.869    0.917    0.039        0.854
+logistic-regression          0.889    0.912    0.046        0.855
+random-forest                0.900    0.927    0.044        0.870
+random-forest (cost-sensitive) 0.905    0.904    0.031        0.869
+random-forest (balanced)     0.896    0.924    0.044        0.868
+
+Saved detector to artifacts/

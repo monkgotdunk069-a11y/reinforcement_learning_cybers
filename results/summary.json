@@ -1,0 +1,471 @@
+{
+ "detector": {
+  "test": {
+   "DQN detector": {
+    "macro_f1": 0.8614116215477445,
+    "detection_rate": 0.9101639344262296,
+    "false_alarm_rate": 0.039136690647482014,
+    "mean_reward": 0.848025,
+    "per_class_recall": {
+     "normal": 0.960863309352518,
+     "dos": 0.9335421016005567,
+     "probe": 0.9126525369299936,
+     "r2l": 0.7788617886178861,
+     "u2r": 0.6492027334851936
+    }
+   },
+   "Gaussian-Bayes (knows generator)": {
+    "macro_f1": 0.8732254226209368,
+    "detection_rate": 0.8216393442622951,
+    "false_alarm_rate": 0.01539568345323741,
+    "mean_reward": 0.807,
+    "per_class_recall": {
+     "normal": 0.9846043165467626,
+     "dos": 0.802366040361865,
+     "probe": 0.7989723827874117,
+     "r2l": 0.8284552845528456,
+     "u2r": 0.7539863325740319
+    }
+   },
+   "logistic-regression": {
+    "macro_f1": 0.8911697688771817,
+    "detection_rate": 0.9081967213114754,
+    "false_alarm_rate": 0.042589928057553954,
+    "mean_reward": 0.855375,
+    "per_class_recall": {
+     "normal": 0.9574100719424461,
+     "dos": 0.930410577592206,
+     "probe": 0.9113680154142582,
+     "r2l": 0.8731707317073171,
+     "u2r": 0.806378132118451
+    }
+   },
+   "random-forest": {
+    "macro_f1": 0.8977436502178016,
+    "detection_rate": 0.9195081967213115,
+    "false_alarm_rate": 0.041942446043165466,
+    "mean_reward": 0.8667,
+    "per_class_recall": {
+     "normal": 0.9580575539568346,
+     "dos": 0.9481558803061935,
+     "probe": 0.9357739242132306,
+     "r2l": 0.8699186991869918,
+     "u2r": 0.7722095671981777
+    }
+   },
+   "random-forest (cost-sensitive)": {
+    "macro_f1": 0.899796681455534,
+    "detection_rate": 0.8988524590163934,
+    "false_alarm_rate": 0.029568345323741006,
+    "mean_reward": 0.86545,
+    "per_class_recall": {
+     "normal": 0.970431654676259,
+     "dos": 0.9446764091858038,
+     "probe": 0.9120102761721259,
+     "r2l": 0.8349593495934959,
+     "u2r": 0.7038724373576309
+    }
+   },
+   "random-forest (balanced)": {
+    "macro_f1": 0.8977503710544967,
+    "detection_rate": 0.9195081967213115,
+    "false_alarm_rate": 0.042158273381294964,
+    "mean_reward": 0.866475,
+    "per_class_recall": {
+     "normal": 0.957841726618705,
+     "dos": 0.9474599860821156,
+     "probe": 0.9351316634553629,
+     "r2l": 0.8674796747967479,
+     "u2r": 0.7881548974943052
+    }
+   }
+  },
+  "drift": {
+   "DQN detector": {
+    "macro_f1": 0.852004439078236,
+    "detection_rate": 0.879672131147541,
+    "false_alarm_rate": 0.032302158273381294,
+    "mean_reward": 0.825125,
+    "per_class_recall": {
+     "normal": 0.9676978417266187,
+     "dos": 0.8764787752261656,
+     "probe": 0.8291586384071933,
+     "r2l": 0.8073170731707318,
+     "u2r": 0.6788154897494305
+    }
+   },
+   "Gaussian-Bayes (knows generator)": {
+    "macro_f1": 0.8557862669219883,
+    "detection_rate": 0.8452459016393442,
+    "false_alarm_rate": 0.024532374100719425,
+    "mean_reward": 0.8039,
+    "per_class_recall": {
+     "normal": 0.9754676258992806,
+     "dos": 0.7839248434237995,
+     "probe": 0.7912652536929994,
+     "r2l": 0.8601626016260162,
+     "u2r": 0.7767653758542141
+    }
+   },
+   "logistic-regression": {
+    "macro_f1": 0.8459651096351475,
+    "detection_rate": 0.8998360655737705,
+    "false_alarm_rate": 0.07453237410071943,
+    "mean_reward": 0.7974,
+    "per_class_recall": {
+     "normal": 0.9254676258992806,
+     "dos": 0.872303409881698,
+     "probe": 0.9017341040462428,
+     "r2l": 0.9113821138211382,
+     "u2r": 0.8177676537585421
+    }
+   },
+   "random-forest": {
+    "macro_f1": 0.8784965338063684,
+    "detection_rate": 0.9008196721311476,
+    "false_alarm_rate": 0.046402877697841724,
+    "mean_reward": 0.83905,
+    "per_class_recall": {
+     "normal": 0.9535971223021583,
+     "dos": 0.8935281837160751,
+     "probe": 0.9113680154142582,
+     "r2l": 0.8861788617886179,
+     "u2r": 0.7790432801822323
+    }
+   },
+   "random-forest (cost-sensitive)": {
+    "macro_f1": 0.8876305450747737,
+    "detection_rate": 0.8744262295081967,
+    "false_alarm_rate": 0.028920863309352517,
+    "mean_reward": 0.841525,
+    "per_class_recall": {
+     "normal": 0.9710791366906475,
+     "dos": 0.8897007654836465,
+     "probe": 0.8831085420680796,
+     "r2l": 0.8528455284552846,
+     "u2r": 0.7015945330296127
+    }
+   },
+   "random-forest (balanced)": {
+    "macro_f1": 0.8810638173207564,
+    "detection_rate": 0.8945901639344263,
+    "false_alarm_rate": 0.0420863309352518,
+    "mean_reward": 0.839575,
+    "per_class_recall": {
+     "normal": 0.9579136690647482,
+     "dos": 0.8890048712595685,
+     "probe": 0.9036608863198459,
+     "r2l": 0.8788617886178862,
+     "u2r": 0.7767653758542141
+    }
+   }
+  },
+  "stealth50": {
+   "DQN detector": {
+    "macro_f1": 0.758600197289907,
+    "detection_rate": 0.7872131147540984,
+    "false_alarm_rate": 0.039136690647482014,
+    "mean_reward": 0.73065,
+    "per_class_recall": {
+     "normal": 0.960863309352518,
+     "dos": 0.8465553235908142,
+     "probe": 0.8060372511239563,
+     "r2l": 0.5390243902439025,
+     "u2r": 0.4123006833712984
+    }
+   },
+   "Gaussian-Bayes (knows generator)": {
+    "macro_f1": 0.7050540250633079,
+    "detection_rate": 0.5778688524590164,
+    "false_alarm_rate": 0.01539568345323741,
+    "mean_reward": 0.574425,
+    "per_class_recall": {
+     "normal": 0.9846043165467626,
+     "dos": 0.5386221294363257,
+     "probe": 0.5459216441875402,
+     "r2l": 0.5455284552845528,
+     "u2r": 0.49430523917995445
+    }
+   },
+   "logistic-regression": {
+    "macro_f1": 0.8060756082312566,
+    "detection_rate": 0.7780327868852459,
+    "false_alarm_rate": 0.042589928057553954,
+    "mean_reward": 0.73605,
+    "per_class_recall": {
+     "normal": 0.9574100719424461,
+     "dos": 0.8308977035490606,
+     "probe": 0.8208092485549133,
+     "r2l": 0.6536585365853659,
+     "u2r": 0.5785876993166287
+    }
+   },
+   "random-forest": {
+    "macro_f1": 0.8135270833604595,
+    "detection_rate": 0.8080327868852459,
+    "false_alarm_rate": 0.041942446043165466,
+    "mean_reward": 0.763725,
+    "per_class_recall": {
+     "normal": 0.9580575539568346,
+     "dos": 0.8768267223382046,
+     "probe": 0.8715478484264612,
+     "r2l": 0.6422764227642277,
+     "u2r": 0.5261958997722096
+    }
+   },
+   "random-forest (cost-sensitive)": {
+    "macro_f1": 0.7982771551948862,
+    "detection_rate": 0.7665573770491804,
+    "false_alarm_rate": 0.029568345323741006,
+    "mean_reward": 0.7438,
+    "per_class_recall": {
+     "normal": 0.970431654676259,
+     "dos": 0.8663883089770354,
+     "probe": 0.8118175979447656,
+     "r2l": 0.5707317073170731,
+     "u2r": 0.45558086560364464
+    }
+   },
+   "random-forest (balanced)": {
+    "macro_f1": 0.8172439325265138,
+    "detection_rate": 0.8072131147540984,
+    "false_alarm_rate": 0.042158273381294964,
+    "mean_reward": 0.763125,
+    "per_class_recall": {
+     "normal": 0.957841726618705,
+     "dos": 0.872999304105776,
+     "probe": 0.8664097623635196,
+     "r2l": 0.6471544715447154,
+     "u2r": 0.5580865603644647
+    }
+   }
+  },
+  "noisy": {
+   "DQN detector": {
+    "macro_f1": 0.7653050862300299,
+    "detection_rate": 0.8831147540983607,
+    "false_alarm_rate": 0.07064748201438849,
+    "mean_reward": 0.763275,
+    "per_class_recall": {
+     "normal": 0.9293525179856115,
+     "dos": 0.9039665970772442,
+     "probe": 0.8888888888888888,
+     "r2l": 0.6138211382113821,
+     "u2r": 0.5216400911161732
+    }
+   },
+   "Gaussian-Bayes (knows generator)": {
+    "macro_f1": 0.8258229140959281,
+    "detection_rate": 0.8250819672131148,
+    "false_alarm_rate": 0.039712230215827336,
+    "mean_reward": 0.77275,
+    "per_class_recall": {
+     "normal": 0.9602877697841726,
+     "dos": 0.8065414057063326,
+     "probe": 0.7996146435452793,
+     "r2l": 0.8105691056910569,
+     "u2r": 0.7129840546697038
+    }
+   },
+   "logistic-regression": {
+    "macro_f1": 0.7980823902089825,
+    "detection_rate": 0.9052459016393443,
+    "false_alarm_rate": 0.11129496402877698,
+    "mean_reward": 0.7541,
+    "per_class_recall": {
+     "normal": 0.888705035971223,
+     "dos": 0.9234516353514266,
+     "probe": 0.9062299293513166,
+     "r2l": 0.859349593495935,
+     "u2r": 0.7744874715261959
+    }
+   },
+   "random-forest": {
+    "macro_f1": 0.8235122302179245,
+    "detection_rate": 0.9009836065573771,
+    "false_alarm_rate": 0.08136690647482014,
+    "mean_reward": 0.7909,
+    "per_class_recall": {
+     "normal": 0.9186330935251799,
+     "dos": 0.9255393180236604,
+     "probe": 0.9126525369299936,
+     "r2l": 0.8300813008130081,
+     "u2r": 0.7334851936218679
+    }
+   },
+   "random-forest (cost-sensitive)": {
+    "macro_f1": 0.850525549697531,
+    "detection_rate": 0.8627868852459016,
+    "false_alarm_rate": 0.04237410071942446,
+    "mean_reward": 0.8121,
+    "per_class_recall": {
+     "normal": 0.9576258992805755,
+     "dos": 0.9154488517745303,
+     "probe": 0.867694283879255,
+     "r2l": 0.7829268292682927,
+     "u2r": 0.6195899772209568
+    }
+   },
+   "random-forest (balanced)": {
+    "macro_f1": 0.8395113323539325,
+    "detection_rate": 0.8831147540983607,
+    "false_alarm_rate": 0.06100719424460432,
+    "mean_reward": 0.804125,
+    "per_class_recall": {
+     "normal": 0.9389928057553957,
+     "dos": 0.9144050104384134,
+     "probe": 0.8933847141939627,
+     "r2l": 0.8195121951219512,
+     "u2r": 0.6947608200455581
+    }
+   }
+  },
+  "posterior_ece_attack": 0.08683961297050119
+ },
+ "defender": {
+  "always-allow (no defence)": {
+   "return": -139.256,
+   "ci95": 9.864873884215111,
+   "damage": 136.29600000000002,
+   "collateral": 0.0,
+   "compromises": 0.74,
+   "attackers_mitigated": 0.0,
+   "benign_mitigated": 0.0
+  },
+  "random (valid actions)": {
+   "return": -56.319449999999996,
+   "ci95": 2.275815078625253,
+   "damage": 12.465649999999997,
+   "collateral": 41.784400000000005,
+   "compromises": 0.335,
+   "attackers_mitigated": 1.0,
+   "benign_mitigated": 1.0
+  },
+  "detector-argmax -> block": {
+   "return": -30.322700000000005,
+   "ci95": 3.97272613642431,
+   "damage": 21.655499999999993,
+   "collateral": 7.329000000000005,
+   "compromises": 0.305,
+   "attackers_mitigated": 0.9442724458204335,
+   "benign_mitigated": 0.18677859391395593
+  },
+  "threshold(block>=0.40, limit>=0.30)": {
+   "return": -25.364549999999998,
+   "ci95": 3.26122320149576,
+   "damage": 16.056699999999996,
+   "collateral": 8.206300000000008,
+   "compromises": 0.24,
+   "attackers_mitigated": 0.955108359133127,
+   "benign_mitigated": 0.1825813221406086
+  },
+  "CyberShield DQN": {
+   "return": -23.598125,
+   "ci95": 2.2629014557645633,
+   "damage": 10.822025000000002,
+   "collateral": 10.558999999999996,
+   "compromises": 0.365,
+   "attackers_mitigated": 0.9938080495356038,
+   "benign_mitigated": 0.440713536201469
+  },
+  "oracle (true labels)": {
+   "return": -7.257899999999999,
+   "ci95": 1.0183389977252961,
+   "damage": 6.421,
+   "collateral": 0.0,
+   "compromises": 0.185,
+   "attackers_mitigated": 1.0,
+   "benign_mitigated": 0.0
+  },
+  "DQN defender + Bayes detector (mismatch)": {
+   "return": -27.54925,
+   "ci95": 2.8548746249568664,
+   "damage": 17.19065,
+   "collateral": 8.3938,
+   "compromises": 0.345,
+   "attackers_mitigated": 0.9442724458204335,
+   "benign_mitigated": 0.310598111227702
+  },
+  "paired_dqn_minus_threshold": {
+   "mean": 1.7664250000000004,
+   "ci95": 2.719420629336524,
+   "dqn_better_frac": 0.43
+  },
+  "stress": {
+   "drift": {
+    "CyberShield DQN": {
+     "return": -22.25415,
+     "ci95": 2.8967291706128195
+    },
+    "threshold(block>=0.40, limit>=0.30)": {
+     "return": -23.86115,
+     "ci95": 4.426938640794155
+    },
+    "always-allow (no defence)": {
+     "return": -135.23199999999997,
+     "ci95": 12.99615245712765
+    }
+   },
+   "stealth50": {
+    "CyberShield DQN": {
+     "return": -24.33,
+     "ci95": 3.2726441926943046
+    },
+    "threshold(block>=0.40, limit>=0.30)": {
+     "return": -23.632699999999996,
+     "ci95": 4.25140332202683
+    },
+    "always-allow (no defence)": {
+     "return": -135.23199999999997,
+     "ci95": 12.99615245712765
+    }
+   },
+   "noisy": {
+    "CyberShield DQN": {
+     "return": -27.2042,
+     "ci95": 3.518580328745115
+    },
+    "threshold(block>=0.40, limit>=0.30)": {
+     "return": -32.55150000000001,
+     "ci95": 3.488061984220701
+    },
+    "always-allow (no defence)": {
+     "return": -135.23199999999997,
+     "ci95": 12.99615245712765
+    }
+   }
+  },
+  "dqn_action_share_by_true_type": {
+   "normal": {
+    "ALLOW": 0.743,
+    "RATE_LIMIT": 0.226,
+    "BLOCK": 0.018,
+    "HONEYPOT": 0.013
+   },
+   "dos": {
+    "ALLOW": 0.021,
+    "RATE_LIMIT": 0.287,
+    "BLOCK": 0.521,
+    "HONEYPOT": 0.171
+   },
+   "probe": {
+    "ALLOW": 0.061,
+    "RATE_LIMIT": 0.798,
+    "BLOCK": 0.08,
+    "HONEYPOT": 0.061
+   },
+   "r2l": {
+    "ALLOW": 0.085,
+    "RATE_LIMIT": 0.566,
+    "BLOCK": 0.269,
+    "HONEYPOT": 0.08
+   },
+   "u2r": {
+    "ALLOW": 0.082,
+    "RATE_LIMIT": 0.559,
+    "BLOCK": 0.327,
+    "HONEYPOT": 0.033
+   }
+  }
+ }
+}

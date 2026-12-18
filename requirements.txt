@@ -1,0 +1,9 @@
+# Versions this project was developed and tested with (Python 3.14). Older minor versions will probably work.
+numpy>=2.0
+torch>=2.5
+scikit-learn>=1.5
+matplotlib>=3.9
+pandas>=2.2
+streamlit>=1.55
+altair>=5.5
+pytest>=8

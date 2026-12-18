@@ -1,0 +1,17 @@
+﻿Training DQN defender for 150000 steps ...
+  step   10000 | eps 0.81 | loss 0.1141 | train-ret(20)   -58.86 | val-score -45.3146 | best -45.3146
+  step   20000 | eps 0.62 | loss 0.1329 | train-ret(20)   -56.36 | val-score -36.4520 | best -36.4520
+  step   30000 | eps 0.43 | loss 0.1227 | train-ret(20)   -52.39 | val-score -40.9294 | best -36.4520
+  step   40000 | eps 0.24 | loss 0.1183 | train-ret(20)   -48.42 | val-score -42.1261 | best -36.4520
+  step   50000 | eps 0.05 | loss 0.1086 | train-ret(20)   -50.14 | val-score -44.7465 | best -36.4520
+  step   60000 | eps 0.05 | loss 0.0909 | train-ret(20)   -44.60 | val-score -36.4944 | best -36.4520
+  step   70000 | eps 0.05 | loss 0.0867 | train-ret(20)   -42.71 | val-score -35.6355 | best -35.6355
+  step   80000 | eps 0.05 | loss 0.0738 | train-ret(20)   -46.38 | val-score -50.3126 | best -35.6355
+  step   90000 | eps 0.05 | loss 0.0692 | train-ret(20)   -41.83 | val-score -39.9443 | best -35.6355
+  step  100000 | eps 0.05 | loss 0.0689 | train-ret(20)   -45.49 | val-score -36.1225 | best -35.6355
+  step  110000 | eps 0.05 | loss 0.0581 | train-ret(20)   -35.64 | val-score -36.6999 | best -35.6355
+  step  120000 | eps 0.05 | loss 0.0476 | train-ret(20)   -46.25 | val-score -37.0610 | best -35.6355
+  step  130000 | eps 0.05 | loss 0.0411 | train-ret(20)   -30.40 | val-score -32.2381 | best -32.2381
+  step  140000 | eps 0.05 | loss 0.0312 | train-ret(20)   -38.89 | val-score -31.0884 | best -31.0884
+  step  150000 | eps 0.05 | loss 0.0292 | train-ret(20)   -36.27 | val-score -22.1251 | best -22.1251
+Saved defender_s1.pt (best val return -22.13)
